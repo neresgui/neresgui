@@ -2,7 +2,7 @@
 
 **`Estudante de Programação`**
 
-Olá! Me chamo Guilherme Neres, tenho 20 anos e moro na capital de São Paulo. Concluí o ensino médio na Escola Estadual Nossa Senhora da Penha e, atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UNICID. Sou apaixonado por tecnologia e estou sempre em busca de novos conhecimentos, seja explorando linguagens de programação, estudando soluções inovadoras ou me atualizando sobre as tendências do mundo tech. Acredito que a curiosidade e a vontade de aprender são essenciais para crescer na área da programação, e é isso que me motiva todos os dias.
+Olá! Me chamo Guilherme Neres, tenho 21 anos e moro na capital de São Paulo. Concluí o ensino médio na Escola Estadual Nossa Senhora da Penha e, atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UNICID. Sou apaixonado por tecnologia e estou sempre em busca de novos conhecimentos, seja explorando linguagens de programação, estudando soluções inovadoras ou me atualizando sobre as tendências do mundo tech. Acredito que a curiosidade e a vontade de aprender são essenciais para crescer na área da programação, e é isso que me motiva todos os dias.
 
 <p align="left">
     <a href="https://github.com/neresgui?tab=repositories&sort=stargazers">
